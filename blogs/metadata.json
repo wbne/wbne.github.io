@@ -406,6 +406,21 @@
                 "workflow"
             ],
             "published": "11/10/2026"
+        },
+        {
+            "filename": "the-busiest-november-formatted.html",
+            "title": "The Busiest November (so far)",
+            "tags": [
+                "hololive",
+                "metal",
+                "dragonforce",
+                "ensiferum",
+                "rhapsody",
+                "sangeet",
+                "maplestory",
+                "league-of-legends"
+            ],
+            "published": "11/26/2026"
         }
     ]
 }
